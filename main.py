@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Revision: character cap re-checked before submission.
 """Entry for Delete Prod, Say Please.
 
 The politest possible note to leave behind after deleting the
